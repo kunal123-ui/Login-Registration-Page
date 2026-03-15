@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Animated Login Register</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container" id="container">
+
+<!-- LOGIN -->
+<div class="form login">
+
+<h2>Login</h2>
+
+<input type="text" id="loginUsername" placeholder="Username">
+<input type="password" id="loginPassword" placeholder="Password">
+
+<label class="showpass">
+<input type="checkbox" onclick="toggleLoginPassword()"> Show Password
+</label>
+<button id="loginBtn">Login</button>
+
+<p>Don't have an account?
+<span onclick="showRegister()">Create Account</span>
+</p>
+
+</div>
+
+
+<!-- REGISTER -->
+<div class="form register">
+
+<h2>Register</h2>
+
+<input type="text" id="regUsername" placeholder="Username">
+<input type="email" id="regEmail" placeholder="Email">
+<input type="password" id="regPassword" placeholder="Password">
+
+<label class="showpass">
+<input type="checkbox" onclick="toggleRegisterPassword()"> Show Password
+</label>
+
+<button id="registerBtn">Register</button>
+
+<p>Already have an account?
+<span onclick="showLogin()">Sign In</span>
+</p>
+
+</div>
+
+
+<!-- ORANGE PANEL -->
+<div class="panel">
+
+<div class="panel-text login-text">
+<h1>WELCOME BACK!</h1>
+<p>We are happy to see you again.</p>
+</div>
+
+<div class="panel-text register-text">
+<h1>WELCOME!</h1>
+<p>Create your account to get started.</p>
+</div>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
